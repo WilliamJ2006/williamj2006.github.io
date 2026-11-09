@@ -11,7 +11,9 @@ form.addEventListener('submit', async (event) => {
     email: formData.get(`email`),
     inquiry: formData.get('inquiry'),
   };
+  submitButton.disabled = true;
   const data = await postForm(formValues);
+  submitButton.disabled = false;
   if (data.error) {
     submitButton.textContent = 'Failed to submit.';
     return;
