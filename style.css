@@ -309,7 +309,8 @@ main {
 
 .project-info img {
     border-radius: 4px;
-    height: 225px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
 }
 
 .project-list figcaption {
@@ -545,10 +546,6 @@ footer {
 
     .project-list {
         grid-template-columns: 1fr 1fr;
-    }
-
-    .project-info img {
-        height: 250px;
     }
 
     .form-info {
