@@ -241,7 +241,12 @@ main {
     flex-wrap: wrap;
 }
 
-.skill-list button {
+.skill-list span {
+    display: inline-block;
+    text-align: center;
+    font-size: 13.333px;
+    line-height: normal;
+    background-color: #efefef;
     border-radius: 20px;
     padding: 10px;
     min-width: 100px;
@@ -252,7 +257,7 @@ main {
     transition: 0.2s ease;
 }
 
-.skill-list button:hover {
+.skill-list span:hover {
     transform: translateY(-2px);
     box-shadow: 0px 1px 4px var(--text-black);
     color: var(--text-white);
