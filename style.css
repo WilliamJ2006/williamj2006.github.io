@@ -344,7 +344,7 @@ main {
 }
 
 .web-links a {
-    color: var(--text-white);
+    color: var(--text-black);
     font-weight: bold;
     transition: color 0.3s ease;
     position: relative;
