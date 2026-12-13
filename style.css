@@ -104,6 +104,9 @@ nav {
 .section-links {
     gap: 15px;
     display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    row-gap: 0;
 }
 
 .section-links a {
@@ -340,6 +343,7 @@ main {
 
 .web-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 25px;
 }
 
