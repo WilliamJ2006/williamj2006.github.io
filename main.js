@@ -2,6 +2,11 @@ import { postForm } from './fetch-helpers.js';
 
 const form = document.querySelector('form');
 const submitButton = document.querySelector('.submit-button');
+const submitLabel = submitButton.textContent;
+
+form.addEventListener('input', () => {
+  submitButton.textContent = submitLabel;
+});
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
