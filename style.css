@@ -568,3 +568,12 @@ footer {
         width: 450px;
     }
 }
+
+
+/* MEDIA QUERIES (REDUCED MOTION) */
+@media (prefers-reduced-motion: reduce) {
+    body,
+    main {
+        animation: none;
+    }
+}
