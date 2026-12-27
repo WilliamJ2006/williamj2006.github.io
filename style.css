@@ -449,10 +449,15 @@ form {
     font-family: monospace, 'Quicksand', 'Poppins', Arial, sans-serif;
 }
 
-.submit-button:hover {
+.submit-button:hover:not(:disabled) {
     background-color: var(--success-green-dark);
     transform: translateY(-2px);
     box-shadow: 0px 4px 12px var(--text-black);
+}
+
+.submit-button:disabled {
+    opacity: 0.6;
+    cursor: progress;
 }
 
 
