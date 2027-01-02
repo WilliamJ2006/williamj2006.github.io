@@ -481,6 +481,7 @@ form {
 .contacts a {
     color: var(--text-gray);
     font-size: .9rem;
+    overflow-wrap: anywhere;
 }
 
 .contacts a:hover {
